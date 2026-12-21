@@ -1,0 +1,261 @@
+{
+  "schemaVersion": "1.0",
+  "type": "licktecho",
+  "id": "techo_jazz_i_got_rhythm",
+  "title": "I Got Rhythm（爵士标准曲）",
+  "author": "George Gershwin",
+  "tags": [
+    "jazz",
+    "standard",
+    "rhythm-changes"
+  ],
+  "notes": "Rhythm Changes 鼻祖曲目，Bb 大调 I–VI–II–V 套路上的典型五声音阶切分旋律。",
+  "createdAt": "2026-12-17T13:40:00+08:00",
+  "updatedAt": "2026-12-17T13:40:00+08:00",
+  "defaults": {
+    "tuning": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ],
+    "capo": 0,
+    "bpm": 168,
+    "timeSignature": "4/4",
+    "key": "Bb major"
+  },
+  "licks": [
+    {
+      "id": "lick_i_got_rhythm_head",
+      "title": "Rhythm Changes A 段五声主题（Bb 大调）",
+      "tags": [
+        "melody",
+        "rhythm-changes"
+      ],
+      "notes": "5–8 品把位：几乎纯用 Bb 大调五声音阶贯穿高速 I–VI–II–V 和声。",
+      "bpm": 168,
+      "key": "Bb major",
+      "scale": {
+        "root": "Bb",
+        "name": "major pentatonic"
+      },
+      "fretWindow": {
+        "mode": "auto"
+      },
+      "measures": [
+        {
+          "timeSignature": "4/4",
+          "beats": [
+            {
+              "duration": "8",
+              "chord": "Bbmaj7",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 5
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "chord": "G7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "8",
+              "chord": "Cm7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "chord": "F7",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 5
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "rest": true
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "8",
+              "chord": "Dm7",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 5
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "chord": "G7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "8",
+              "triplet": true,
+              "chord": "Cm7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "triplet": true,
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "triplet": true,
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 5
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "chord": "F7",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 7,
+                  "tech": [
+                    "vibrato"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "rest": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

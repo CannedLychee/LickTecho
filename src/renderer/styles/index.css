@@ -1,0 +1,308 @@
+@import "tailwindcss";
+
+:root,
+:root[data-theme="parchment"] {
+  color-scheme: light;
+
+  --bg-canvas: #FBF8F3;
+  --bg-panel: #F3EEE5;
+  --bg-toolbar: #F6F2EA;
+  --bg-surface: #FFFDFA;
+  --bg-input: #F0EAE0;
+  --bg-hover: #EAE2D5;
+
+  --border-subtle: #E4DCCE;
+  --border-strong: #CFC4B2;
+
+  --text-primary: #26211B;
+  --text-secondary: #5F564B;
+  --text-muted: #8E8375;
+
+  --accent-primary: #B4532A;
+  --accent-primary-soft: rgba(180, 83, 42, 0.11);
+  --accent-primary-border: rgba(180, 83, 42, 0.3);
+
+  --accent-secondary: #2A5B6B;
+  --accent-secondary-soft: rgba(42, 91, 107, 0.11);
+  --accent-secondary-border: rgba(42, 91, 107, 0.3);
+
+  --status-saved-text: #2E6F4E;
+  --status-saved-bg: rgba(46, 111, 78, 0.1);
+  --status-saved-border: rgba(46, 111, 78, 0.25);
+  --status-dirty-text: #B4532A;
+  --status-dirty-bg: rgba(180, 83, 42, 0.11);
+  --status-dirty-border: rgba(180, 83, 42, 0.28);
+  --status-error-text: #B42318;
+  --status-error-bg: rgba(180, 35, 24, 0.1);
+  --status-error-border: rgba(180, 35, 24, 0.28);
+
+  --score-paper: #FFFDFA;
+  --score-line: #D4CBBC;
+  --score-barline: #8A7F70;
+  --score-stem: #3A332B;
+  --score-note: #1F4E5F;
+  --score-note-hover: #B4532A;
+  --score-chord: #B4532A;
+  --score-tech: #9A4A24;
+  --score-rest: #3A332B;
+  --score-hover-col: rgba(180, 83, 42, 0.08);
+
+  --fretboard-bg: #4A372B;
+  --fretboard-border: #36271D;
+  --fretboard-nut: #F1E8D8;
+  --fretboard-fret: #B3A494;
+  --fretboard-inlay: #D8CBB8;
+  --fretboard-string: #EDE4D3;
+  --fretboard-label: #6B6155;
+
+  --cat-root: #B43E2A;
+  --cat-guide: #1F5E78;
+  --cat-fifth: #2F6F4E;
+  --cat-tension: #8B5A2B;
+  --cat-chromatic: #7B6F63;
+  --fret-outside: #D97706;
+
+  --scrollbar-thumb: rgba(110, 96, 80, 0.24);
+  --scrollbar-thumb-hover: rgba(110, 96, 80, 0.42);
+}
+
+:root[data-theme="nordic"] {
+  color-scheme: light;
+
+  --bg-canvas: #F6F7F9;
+  --bg-panel: #ECEFF4;
+  --bg-toolbar: #F1F3F6;
+  --bg-surface: #FFFFFF;
+  --bg-input: #E7EBF0;
+  --bg-hover: #E1E6EE;
+
+  --border-subtle: #DCE1E9;
+  --border-strong: #C5CDD9;
+
+  --text-primary: #1B2028;
+  --text-secondary: #525B6B;
+  --text-muted: #8490A3;
+
+  --accent-primary: #2563EB;
+  --accent-primary-soft: rgba(37, 99, 235, 0.1);
+  --accent-primary-border: rgba(37, 99, 235, 0.28);
+
+  --accent-secondary: #0F766E;
+  --accent-secondary-soft: rgba(15, 118, 110, 0.1);
+  --accent-secondary-border: rgba(15, 118, 110, 0.28);
+
+  --status-saved-text: #15803D;
+  --status-saved-bg: rgba(21, 128, 61, 0.1);
+  --status-saved-border: rgba(21, 128, 61, 0.25);
+  --status-dirty-text: #C2410C;
+  --status-dirty-bg: rgba(194, 65, 12, 0.1);
+  --status-dirty-border: rgba(194, 65, 12, 0.26);
+  --status-error-text: #B91C1C;
+  --status-error-bg: rgba(185, 28, 28, 0.1);
+  --status-error-border: rgba(185, 28, 28, 0.26);
+
+  --score-paper: #FFFFFF;
+  --score-line: #CBD2DC;
+  --score-barline: #64748B;
+  --score-stem: #334155;
+  --score-note: #1D4ED8;
+  --score-note-hover: #0F766E;
+  --score-chord: #B45309;
+  --score-tech: #0F766E;
+  --score-rest: #334155;
+  --score-hover-col: rgba(37, 99, 235, 0.07);
+
+  --fretboard-bg: #EADDC8;
+  --fretboard-border: #CBBBA0;
+  --fretboard-nut: #FFFFFF;
+  --fretboard-fret: #9C8E78;
+  --fretboard-inlay: #5B5041;
+  --fretboard-string: #4B433A;
+  --fretboard-label: #64748B;
+
+  --cat-root: #C83232;
+  --cat-guide: #1D4ED8;
+  --cat-fifth: #0F766E;
+  --cat-tension: #7C3AED;
+  --cat-chromatic: #64748B;
+  --fret-outside: #D97706;
+
+  --scrollbar-thumb: rgba(100, 116, 139, 0.25);
+  --scrollbar-thumb-hover: rgba(100, 116, 139, 0.42);
+}
+
+:root[data-theme="sage"] {
+  color-scheme: light;
+
+  --bg-canvas: #F4F6F1;
+  --bg-panel: #EAEFE6;
+  --bg-toolbar: #EEF2EA;
+  --bg-surface: #FAFBF8;
+  --bg-input: #E3E9DE;
+  --bg-hover: #DBE3D5;
+
+  --border-subtle: #D5DFCF;
+  --border-strong: #BAC8B2;
+
+  --text-primary: #202821;
+  --text-secondary: #4E5B4F;
+  --text-muted: #7C8A7C;
+
+  --accent-primary: #3B6E4C;
+  --accent-primary-soft: rgba(59, 110, 76, 0.12);
+  --accent-primary-border: rgba(59, 110, 76, 0.3);
+
+  --accent-secondary: #8C5A32;
+  --accent-secondary-soft: rgba(140, 90, 50, 0.11);
+  --accent-secondary-border: rgba(140, 90, 50, 0.28);
+
+  --status-saved-text: #2E6F4E;
+  --status-saved-bg: rgba(46, 111, 78, 0.11);
+  --status-saved-border: rgba(46, 111, 78, 0.26);
+  --status-dirty-text: #9A5524;
+  --status-dirty-bg: rgba(154, 85, 36, 0.11);
+  --status-dirty-border: rgba(154, 85, 36, 0.28);
+  --status-error-text: #B42318;
+  --status-error-bg: rgba(180, 35, 24, 0.1);
+  --status-error-border: rgba(180, 35, 24, 0.26);
+
+  --score-paper: #FAFBF8;
+  --score-line: #C5D0BF;
+  --score-barline: #6B7B6C;
+  --score-stem: #2C382D;
+  --score-note: #2B593B;
+  --score-note-hover: #8C5A32;
+  --score-chord: #8C5A32;
+  --score-tech: #3B6E4C;
+  --score-rest: #2C382D;
+  --score-hover-col: rgba(59, 110, 76, 0.08);
+
+  --fretboard-bg: #39423A;
+  --fretboard-border: #283029;
+  --fretboard-nut: #EFF2EC;
+  --fretboard-fret: #95A396;
+  --fretboard-inlay: #CBD6C9;
+  --fretboard-string: #E4EBE2;
+  --fretboard-label: #5E6B5F;
+
+  --cat-root: #B84A39;
+  --cat-guide: #2E6650;
+  --cat-fifth: #4D7C0F;
+  --cat-tension: #9A5B2C;
+  --cat-chromatic: #6B7B6C;
+  --fret-outside: #D97706;
+
+  --scrollbar-thumb: rgba(88, 107, 89, 0.25);
+  --scrollbar-thumb-hover: rgba(88, 107, 89, 0.42);
+}
+
+:root[data-theme="espresso"] {
+  color-scheme: dark;
+
+  --bg-canvas: #1A1715;
+  --bg-panel: #211D1A;
+  --bg-toolbar: #1E1A17;
+  --bg-surface: #25201D;
+  --bg-input: #171412;
+  --bg-hover: #2E2824;
+
+  --border-subtle: #332C27;
+  --border-strong: #483E37;
+
+  --text-primary: #F2EBE3;
+  --text-secondary: #B9ADA1;
+  --text-muted: #85786C;
+
+  --accent-primary: #D98A4E;
+  --accent-primary-soft: rgba(217, 138, 78, 0.16);
+  --accent-primary-border: rgba(217, 138, 78, 0.36);
+
+  --accent-secondary: #7FA99B;
+  --accent-secondary-soft: rgba(127, 169, 155, 0.15);
+  --accent-secondary-border: rgba(127, 169, 155, 0.34);
+
+  --status-saved-text: #7EC49B;
+  --status-saved-bg: rgba(126, 196, 155, 0.12);
+  --status-saved-border: rgba(126, 196, 155, 0.26);
+  --status-dirty-text: #E2A064;
+  --status-dirty-bg: rgba(226, 160, 100, 0.14);
+  --status-dirty-border: rgba(226, 160, 100, 0.32);
+  --status-error-text: #F28B82;
+  --status-error-bg: rgba(242, 139, 130, 0.14);
+  --status-error-border: rgba(242, 139, 130, 0.32);
+
+  --score-paper: #1C1816;
+  --score-line: #3C342E;
+  --score-barline: #75685D;
+  --score-stem: #B9ADA1;
+  --score-note: #9CC5B8;
+  --score-note-hover: #E6A972;
+  --score-chord: #E6A972;
+  --score-tech: #D98A4E;
+  --score-rest: #D7CCC0;
+  --score-hover-col: rgba(217, 138, 78, 0.1);
+
+  --fretboard-bg: #2B211B;
+  --fretboard-border: #3E3129;
+  --fretboard-nut: #EFE5D8;
+  --fretboard-fret: #6C5B4F;
+  --fretboard-inlay: #5C4E43;
+  --fretboard-string: #B7A797;
+  --fretboard-label: #988A7D;
+
+  --cat-root: #E87A5D;
+  --cat-guide: #79B4C2;
+  --cat-fifth: #82C29A;
+  --cat-tension: #D9A05B;
+  --cat-chromatic: #9A8F84;
+  --fret-outside: #F59E0B;
+
+  --scrollbar-thumb: rgba(185, 173, 161, 0.22);
+  --scrollbar-thumb-hover: rgba(185, 173, 161, 0.38);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", sans-serif;
+  }
+
+  ::selection {
+    background: var(--accent-primary-soft);
+    color: var(--text-primary);
+  }
+}
+
+.drag-region {
+  -webkit-app-region: drag;
+}
+
+.no-drag {
+  -webkit-app-region: no-drag;
+}
+
+.font-mono-fret {
+  font-family: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, monospace;
+}
+
+/* 极简 macOS 风格滚动条 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}

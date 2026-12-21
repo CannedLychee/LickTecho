@@ -1,0 +1,1755 @@
+{
+  "schemaVersion": "1.0",
+  "type": "licktecho",
+  "id": "techo_jazz_take_five",
+  "title": "Take Five（完整主题）",
+  "author": "Paul Desmond",
+  "tags": [
+    "jazz",
+    "standard",
+    "5/4",
+    "eb-minor"
+  ],
+  "notes": "依据《The Real Book Sixth Edition Vol. 1》第 397 页逐音录入：5/4 拍 Eb 小调完整 A–B–A' 主题旋律、原谱和弦与 Cell 分段。",
+  "createdAt": "2026-12-17T13:40:00+08:00",
+  "updatedAt": "2026-12-18T06:01:03.584Z",
+  "defaults": {
+    "tuning": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ],
+    "capo": 0,
+    "bpm": 166,
+    "timeSignature": "5/4",
+    "key": "Eb minor"
+  },
+  "licks": [
+    {
+      "id": "lick_take_five_full_head",
+      "title": "完整主题旋律（A–B–A' · 5/4 拍 · Eb 小调）",
+      "tags": [
+        "melody",
+        "5/4",
+        "aba"
+      ],
+      "notes": "严格对照 Real Book 第 6 版 p.397 逐音录入（音乐会原调音高）：A/A' 段在 6–11 品演奏 Ebm ↔ Bbm7 律动与十六分装饰句；B 段在 8–14 品演奏 Cbmaj7 → Bbm7 → Abm7 → Gbmaj7 与 Fm7 → Bbm7 过渡。",
+      "bpm": 166,
+      "timeSignature": "5/4",
+      "key": "Eb minor",
+      "scale": {
+        "root": "Eb",
+        "name": "minor pentatonic"
+      },
+      "fretWindow": {
+        "mode": "full"
+      },
+      "cells": [
+        {
+          "id": "cell_take5_intro",
+          "label": "Intro 拾音",
+          "color": "amber",
+          "start": {
+            "measure": 0,
+            "beat": 1
+          },
+          "end": {
+            "measure": 0,
+            "beat": 4
+          }
+        },
+        {
+          "id": "cell_take5_a",
+          "label": "A 段主题",
+          "color": "terracotta",
+          "start": {
+            "measure": 1,
+            "beat": 0
+          },
+          "end": {
+            "measure": 8,
+            "beat": 0
+          },
+          "scale": {
+            "root": "Eb",
+            "name": "blues"
+          }
+        },
+        {
+          "id": "cell_take5_b1",
+          "label": "B 段前半 (Cb–Gb)",
+          "color": "cobalt",
+          "start": {
+            "measure": 9,
+            "beat": 0
+          },
+          "end": {
+            "measure": 12,
+            "beat": 8
+          }
+        },
+        {
+          "id": "cell_take5_b2",
+          "label": "B 段后半 (Cb–Fm7)",
+          "color": "plum",
+          "start": {
+            "measure": 13,
+            "beat": 0
+          },
+          "end": {
+            "measure": 16,
+            "beat": 0
+          }
+        },
+        {
+          "id": "cell_take5_a2",
+          "label": "A' 再现收束",
+          "color": "emerald",
+          "start": {
+            "measure": 16,
+            "beat": 1
+          },
+          "end": {
+            "measure": 24,
+            "beat": 0
+          }
+        }
+      ],
+      "measures": [
+        {
+          "timeSignature": "5/4",
+          "beats": [
+            {
+              "duration": "2",
+              "dotted": true,
+              "rest": true,
+              "chord": "Ebm"
+            },
+            {
+              "duration": "8",
+              "chord": "Bbm7",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "8",
+              "chord": "Ebm",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 10,
+                  "accidental": "n"
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 10,
+                  "accidental": "n"
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 9,
+                  "accidental": "b"
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "chord": "Bbm7",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "2",
+              "dotted": true,
+              "chord": "Ebm",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "chord": "Bbm7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6,
+                  "tech": [
+                    "hammer-on"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 7,
+                  "tech": [
+                    "pull-off"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "2",
+              "dotted": true,
+              "chord": "Ebm",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "chord": "Bbm7",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 6,
+                  "tech": [
+                    "hammer-on"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8,
+                  "tech": [
+                    "pull-off"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "2",
+              "dotted": true,
+              "chord": "Ebm",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "chord": "Bbm7",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "8",
+              "chord": "Ebm",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 10,
+                  "accidental": "n"
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 10,
+                  "accidental": "n"
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 9,
+                  "accidental": "b"
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "chord": "Bbm7",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "2",
+              "dotted": true,
+              "chord": "Ebm",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "chord": "Bbm7",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 6,
+                  "tech": [
+                    "hammer-on"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8,
+                  "tech": [
+                    "pull-off"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "2",
+              "dotted": true,
+              "chord": "Ebm",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "chord": "Bbm7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6,
+                  "tech": [
+                    "hammer-on"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 7,
+                  "tech": [
+                    "pull-off"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "2",
+              "dotted": true,
+              "chord": "Ebm",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8,
+                  "tech": [
+                    "vibrato"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "2",
+              "rest": true
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "8",
+              "chord": "Cbmaj7",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 14
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 12
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 13
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 12
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 13,
+                  "accidental": "n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "8",
+              "chord": "Bbm7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 14
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 13
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 14
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 9
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 10,
+                  "accidental": "n"
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "8",
+              "chord": "Abm7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 12
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 12
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 9,
+                  "accidental": "b"
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 10
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 9
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 10,
+                  "accidental": "n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "8",
+              "chord": "Gbmaj7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 10,
+                  "accidental": "n"
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 12
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 9
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 9
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 8,
+                  "accidental": "n"
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 9
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 10,
+                  "accidental": "n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "8",
+              "chord": "Cbmaj7",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 14
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 12
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 13
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 12
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 13,
+                  "accidental": "n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "8",
+              "chord": "Bbm7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 14
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 13
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 14
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 9
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 10,
+                  "accidental": "n"
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "8",
+              "chord": "Abm7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 12
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 12
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 9,
+                  "accidental": "b"
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 10
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 9
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 12
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "2",
+              "dotted": true,
+              "chord": "Fm7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 12
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "chord": "Bbm7",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "8",
+              "chord": "Ebm",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 10,
+                  "accidental": "n"
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 10,
+                  "accidental": "n"
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 9,
+                  "accidental": "b"
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "chord": "Bbm7",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "2",
+              "dotted": true,
+              "chord": "Ebm",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "chord": "Bbm7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6,
+                  "tech": [
+                    "hammer-on"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 7,
+                  "tech": [
+                    "pull-off"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "2",
+              "dotted": true,
+              "chord": "Ebm",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "chord": "Bbm7",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 6,
+                  "tech": [
+                    "hammer-on"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8,
+                  "tech": [
+                    "pull-off"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "2",
+              "dotted": true,
+              "chord": "Ebm",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "chord": "Bbm7",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "8",
+              "chord": "Ebm",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 10,
+                  "accidental": "n"
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 11
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 10,
+                  "accidental": "n"
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 9,
+                  "accidental": "b"
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "chord": "Bbm7",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "2",
+              "dotted": true,
+              "chord": "Ebm",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "chord": "Bbm7",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 6,
+                  "tech": [
+                    "hammer-on"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8,
+                  "tech": [
+                    "pull-off"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "2",
+              "dotted": true,
+              "chord": "Ebm",
+              "notes": [
+                {
+                  "string": 4,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "chord": "Bbm7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6,
+                  "tech": [
+                    "hammer-on"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 7,
+                  "tech": [
+                    "pull-off"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "16",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "2",
+              "dotted": true,
+              "chord": "Ebm",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 8,
+                  "tech": [
+                    "vibrato"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "2",
+              "rest": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

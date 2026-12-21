@@ -1,0 +1,217 @@
+{
+  "schemaVersion": "1.0",
+  "type": "licktecho",
+  "id": "techo_jazz_georgia_on_my_mind",
+  "title": "Georgia on My Mind（爵士标准曲）",
+  "author": "Hoagy Carmichael",
+  "tags": [
+    "jazz",
+    "standard",
+    "ballad"
+  ],
+  "notes": "经典 F 大调灵魂抒情标准曲，涵盖 Fmaj7 → A7 → Dm7 → Bb7 → Bdim7 的色彩进行。",
+  "createdAt": "2026-12-17T13:40:00+08:00",
+  "updatedAt": "2026-12-17T13:40:00+08:00",
+  "defaults": {
+    "tuning": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ],
+    "capo": 0,
+    "bpm": 76,
+    "timeSignature": "4/4",
+    "key": "F major"
+  },
+  "licks": [
+    {
+      "id": "lick_georgia_head",
+      "title": "A 段主旋律与 1-6-2-5 转调（F 大调）",
+      "tags": [
+        "melody",
+        "ballad"
+      ],
+      "notes": "5–8 品把位：注意第 3 小节 Bdim7 经过时旋律音 D 与 F 的导向张力。",
+      "bpm": 76,
+      "key": "F major",
+      "scale": {
+        "root": "F",
+        "name": "major"
+      },
+      "fretWindow": {
+        "mode": "auto"
+      },
+      "measures": [
+        {
+          "timeSignature": "4/4",
+          "beats": [
+            {
+              "duration": "4",
+              "dotted": true,
+              "chord": "Fmaj7",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 5
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "2",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6,
+                  "tech": [
+                    "vibrato"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "4",
+              "chord": "A7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 5
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "chord": "Dm7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "4",
+              "dotted": true,
+              "chord": "Bb7",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 5
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "chord": "Bdim7",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "4",
+              "chord": "Am7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "chord": "D7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "chord": "Gm7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "chord": "C7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

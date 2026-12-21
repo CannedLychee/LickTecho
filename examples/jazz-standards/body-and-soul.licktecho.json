@@ -1,0 +1,232 @@
+{
+  "schemaVersion": "1.0",
+  "type": "licktecho",
+  "id": "techo_jazz_body_and_soul",
+  "title": "Body and Soul（爵士标准曲）",
+  "author": "Johnny Green",
+  "tags": [
+    "jazz",
+    "standard",
+    "ballad"
+  ],
+  "notes": "经典 Db 大调爵士抒情标准曲，A 段以 Ebm7 → Bb7b9 → Ebm7 → Ab7 → Dbmaj7 展开。",
+  "createdAt": "2026-12-17T13:40:00+08:00",
+  "updatedAt": "2026-12-17T13:40:00+08:00",
+  "defaults": {
+    "tuning": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ],
+    "capo": 0,
+    "bpm": 68,
+    "timeSignature": "4/4",
+    "key": "Db major"
+  },
+  "licks": [
+    {
+      "id": "lick_body_and_soul_head",
+      "title": "A 段主题旋律（Db 大调）",
+      "tags": [
+        "melody",
+        "ballad"
+      ],
+      "notes": "3–6 品把位演奏：注意第 1 小节切分上行至 Bb7b9 延伸音，第 2 小节落到高音 Bb4。",
+      "bpm": 68,
+      "key": "Db major",
+      "scale": {
+        "root": "Db",
+        "name": "major"
+      },
+      "fretWindow": {
+        "mode": "auto"
+      },
+      "measures": [
+        {
+          "timeSignature": "4/4",
+          "beats": [
+            {
+              "duration": "8",
+              "rest": true
+            },
+            {
+              "duration": "8",
+              "chord": "Ebm7",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 3
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 4
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "chord": "Bb7b9",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "4",
+              "dotted": true,
+              "chord": "Ebm7",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 4
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "chord": "Ab7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "4",
+              "chord": "Dbmaj7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 4
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 4
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "chord": "Gb7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "2",
+              "chord": "Fm7",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 4,
+                  "tech": [
+                    "vibrato"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "chord": "Bb7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "rest": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "schemaVersion": "1.0",
+  "type": "licktecho",
+  "id": "techo_jazz_honeysuckle_rose",
+  "title": "Honeysuckle Rose（爵士标准曲）",
+  "author": "Fats Waller",
+  "tags": [
+    "jazz",
+    "standard",
+    "swing"
+  ],
+  "notes": "经典 F 大调摇摆标准曲，A 段围绕 Gm7 → C7 的二五连接动机反复与转折。",
+  "createdAt": "2026-12-17T13:40:00+08:00",
+  "updatedAt": "2026-12-17T13:40:00+08:00",
+  "defaults": {
+    "tuning": [
+      "E2",
+      "A2",
+      "D3",
+      "G3",
+      "B3",
+      "E4"
+    ],
+    "capo": 0,
+    "bpm": 138,
+    "timeSignature": "4/4",
+    "key": "F major"
+  },
+  "licks": [
+    {
+      "id": "lick_honeysuckle_rose_head",
+      "title": "A 段经典摇摆主题（F 大调）",
+      "tags": [
+        "melody",
+        "swing",
+        "ii-v"
+      ],
+      "notes": "5–8 品把位：四音动机分别落在 Gm7 的 5 音（D）与 C7 的 5 音（G）上形成呼应。",
+      "bpm": 138,
+      "key": "F major",
+      "scale": {
+        "root": "F",
+        "name": "major"
+      },
+      "fretWindow": {
+        "mode": "auto"
+      },
+      "measures": [
+        {
+          "timeSignature": "4/4",
+          "beats": [
+            {
+              "duration": "8",
+              "chord": "Gm7",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 5
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 5
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "8",
+              "chord": "C7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 5
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "8",
+              "chord": "Gm7",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 5
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 6
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 5
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "4",
+              "dotted": true,
+              "chord": "C7",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 8
+                }
+              ]
+            },
+            {
+              "duration": "8",
+              "notes": [
+                {
+                  "string": 2,
+                  "fret": 5
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 7
+                }
+              ]
+            },
+            {
+              "duration": "4",
+              "notes": [
+                {
+                  "string": 3,
+                  "fret": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "beats": [
+            {
+              "duration": "2",
+              "chord": "Fmaj7",
+              "notes": [
+                {
+                  "string": 1,
+                  "fret": 5,
+                  "tech": [
+                    "vibrato"
+                  ]
+                }
+              ]
+            },
+            {
+              "duration": "2",
+              "rest": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
