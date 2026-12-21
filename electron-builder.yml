@@ -1,0 +1,23 @@
+appId: com.cannedlychee.licktecho
+productName: LickTecho
+copyright: Copyright © 2026 CannedLychee
+directories:
+  output: dist
+files:
+  - out/**/*
+  - package.json
+  - '!node_modules/**/*'
+asar: true
+npmRebuild: false
+mac:
+  category: public.app-category.music
+  artifactName: ${productName}-${version}-${arch}.${ext}
+  target:
+    - target: dmg
+      arch:
+        - arm64
+    - target: zip
+      arch:
+        - arm64
+dmg:
+  title: LickTecho ${version}
